@@ -13,6 +13,7 @@ git init -b main
 git remote add origin https://github.com/sgoroshko/herdr-app.git
 git fetch origin
 git checkout -f -B main origin/main      # overwrites keys.json, settings.json
+git config credential.helper '!gh auth git-credential'   # push with your `gh auth login`
 mkdir -p ~/.claude/skills
 ln -s ~/.config/herdr-app/skills/herdr-sync ~/.claude/skills/herdr-sync
 ```
