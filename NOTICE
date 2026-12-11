@@ -1,0 +1,40 @@
+NA29 Islands
+Copyright 2026 NA29
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+Includes modified layout and mod code from Herdr and herdr-layout-examples
+(herdrdev and contributors), licensed under Apache-2.0:
+https://github.com/herdrdev/herdr-app
+https://github.com/herdrdev/herdr-layout-examples
+
+Changes include the islands layout, workspace presentation, navigation, settings
+system, themes, activity views, files/changes panel, status/usage panels and
+prefix-menu behavior, window styles, sidebar agent views, the context panel and
+the usage dashboard.
+Layout cloned_from metadata and mod source comments retain provenance.
+
+Included Lucide/Feather icons retain their ISC/MIT terms:
+see licenses/lucide-feather.txt.
+The Rose Pine palette retains its MIT terms: see licenses/rose-pine.txt.
+
+No fonts, third-party wallpaper artwork, audio assets or Herdr application binaries
+are distributed in this repository. The bundled backgrounds/na29-aurora.jpg is original to this
+project. This project is not endorsed by those projects.
+
+----------------------------------------------------------------------
+
+sgoroshko/herdr-app: personal modifications, 2026, Apache-2.0.
+The text above is the NOTICE of NA29 Islands, kept as required; its mentions of
+backgrounds refer to that project, not to this one.
+
+- mods/my-files, mods/my-tabs, mods/my-new-menu: modified copies of Herdr's shipped
+  `files`, `tabs` and `new-menu` mods (https://github.com/herdrdev/herdr-app).
+- mods/my-sidebar: based on Herdr's `spaces` mod by way of Nagell/herdr-nested-tabs;
+  see the header of main.js and LICENSE-nerd-tree-apache2.
+- mods/my-goto, mods/my-keys, mods/my-prompt, mods/my-settings, mods/tmux-prefix,
+  themes/, keys.json, rice.json: from or based on NA29 Islands
+  (https://github.com/NA29/na29s-islands), changed here.
+- mods/md-viewer/md.svg: JetBrains Markdown file icon (Apache-2.0), recolored.
+- mods/my-limits/icons: the Claude and Codex logos are trademarks of Anthropic and
+  OpenAI. This project is not endorsed by them.
